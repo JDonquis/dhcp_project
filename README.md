@@ -2,7 +2,7 @@
 
 Aplicación de escritorio para gestionar configuraciones DHCP de servidores Linux.
 
-![Screenshot DHCP Manager](./public/assets/img/dhcpmanager.png)
+![Screenshot DHCP Manager V2](./public/assets/img/dhcpmanager.png)
 
 ## Requisitos
 
